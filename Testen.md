@@ -1,10 +1,10 @@
-##Lighthouse test
+## Lighthouse test
 
 Ik heb mijn eigen examen <a href="https://examendaan.rdjwebdevelopment.nl/">website</a> gekozen van het mbo voor de test omdahet me interessant leek om mijn eigen werk natekijken. Als resultaat kwam er een score van 93 uit best goed!
 
 ![image](https://github.com/Daan645/all-human-wcag-audit/assets/54812898/7272b2f3-bc77-439e-bb02-488863721e46)
 
-##Problemen
+## Problemen
 
 
 ### Contrast
