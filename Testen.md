@@ -32,6 +32,28 @@ Ik heb in mijn site voor design keuze sommige tekst kleiner gemaakt alleen die s
 Over het algemeen als we de head van de home niet mee rekenen waren voor de rest de contrasten goed. en is alle tekst goed leesbaar door de grootte ervan.
 
 
+## Handtest
+
+### Keyboard test
+Als ik op tab drukte en de pijltjes werd er bij veel niet vermeld waar je opstond dit zou opgelost kunnen worden door een animatie of een kleur te geven wanneer een geselecteerd element active is.
+
+## Narrator test
+Met de narrator werkte alles goed hoorde precies welke knop wat was en welke link waarnaartoe ging. Het enige wat het niet deed waren de producten maar daar kwam er in de lighthouse test al uit dat de links niet goed genoemt waren dus daar moet als oplossing een alt tekst aan het a element worden toegevoegd.
+
+## Interactieve elementen
+De interactieve elemten op de site zijn duidelijk als je hovert over een link verandert deze van kleur en bij de dropdown menus staat ook een pijltje om aantegeven dat het een drop down is.
+(afbeelding om aan te tonen wat de links op hover doen)
+![image](https://github.com/Daan645/all-human-wcag-audit/assets/54812898/427b8ca1-4fe4-49f5-a223-0e27944d2603)
+
+
+## Headings en landdmarks
+Sommige headings in het design staan niet op volgorde zoals hier op deze afbeelding:
+![image](https://github.com/Daan645/all-human-wcag-audit/assets/54812898/e43394c0-f737-412a-87cd-96a309ac729a)
+er is nog ruimte voor verbetering op de site voor de headings. hier zou bijvoorbeeld een oplossing zijn om de h3 onder de h1 te doen zodat deze klopt.
+
+
+
+
 
 
 
