@@ -58,7 +58,7 @@ De kleur contrast test heb ik op mijn vorige versie van be-rain uitgevoerd. Deze
 
 ## Presentatie
 
-Ik heb voor een groepje deze test gepresenteerd. De presentatie ging erg goed, ik heb laten zien welke punten van de website verbeterd moesten worden en wat daarvoor de oplossing is. Ik heb mijn punten goed en duidelijk kunnen onderbouwen. Ook heb ik aangegeven wat er goed ging en hoe ik te werk ben gegaan tijdens het testen.
+Ik heb voor een groepje deze test gepresenteerd. De presentatie ging erg goed, ik heb laten zien welke punten van de website verbeterd moesten worden en wat daarvoor de oplossing is. Ik heb mijn punten goed en duidelijk kunnen onderbouwen. Ook heb ik aangegeven wat er goed ging en hoe ik te werk ben gegaan tijdens het testen. Ook heb ik issues gehad en deze verwerkt zie <a href="https://github.com/Daan645/all-human-wcag-audit/issues">hier</a>
 
 
 
