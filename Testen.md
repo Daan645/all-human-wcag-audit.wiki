@@ -35,7 +35,7 @@ Over het algemeen als we de head van de home niet mee rekenen waren voor de rest
 ## Handtest
 
 ### Keyboard test
-Als ik op tab drukte en de pijltjes werd er bij veel niet vermeld waar je opstond dit zou opgelost kunnen worden door een animatie of een kleur te geven wanneer een geselecteerd element active is.
+Als ik op tab drukte en de pijltjes werd er bij veel niet vermeld waar je opstond je hovert over knoppen maar er wordt niet aangegeven dat je er bent door middel van een vierkantje of kleur verandering waardoor dit niet duidelijk is. dit zou opgelost kunnen worden door een animatie of een kleur te geven wanneer een geselecteerd element active is.
 
 ## Narrator test
 Met de narrator werkte alles goed hoorde precies welke knop wat was en welke link waarnaartoe ging. Het enige wat het niet deed waren de producten maar daar kwam er in de lighthouse test al uit dat de links niet goed genoemt waren dus daar moet als oplossing een alt tekst aan het a element worden toegevoegd.
