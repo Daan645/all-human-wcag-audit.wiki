@@ -51,6 +51,15 @@ Sommige headings in het design staan niet op volgorde zoals hier op deze afbeeld
 ![image](https://github.com/Daan645/all-human-wcag-audit/assets/54812898/e43394c0-f737-412a-87cd-96a309ac729a)
 er is nog ruimte voor verbetering op de site voor de headings. hier zou bijvoorbeeld een oplossing zijn om de h3 onder de h1 te doen zodat deze klopt.
 
+## Kleur contrast test
+De kleur contrast test heb ik op mijn vorige versie van be-rain uitgevoerd. Deze kun je <a href="https://github.com/Daan645/b-rain/wiki/5.-Testen-%F0%9F%A7%91%F0%9F%8F%BF%E2%80%8D%F0%9F%92%BB">hier</a> vinden.
+
+
+
+## Presentatie
+
+Ik heb voor een groepje deze test gepresenteerd. De presentatie ging erg goed, ik heb laten zien welke punten van de website verbeterd moesten worden en wat daarvoor de oplossing is. Ik heb mijn punten goed en duidelijk kunnen onderbouwen. Ook heb ik aangegeven wat er goed ging en hoe ik te werk ben gegaan tijdens het testen.
+
 
 
 
